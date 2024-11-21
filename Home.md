@@ -20,7 +20,7 @@ All inputs use the internal pull-down resistor.
 
 ## Running
 ### C
-`./drone-id` will print the drone ID and button state.  `./drone-id -v` will output only the drone ID with no extra text.  This is useful for capturing the value from stdout or piping to other programs.
+`./drone-id` will print the drone ID and button state.  `./drone-id --value` will output only the drone ID with no extra text.  This is useful for capturing the value from stdout or piping to other programs.
 
 ### Python
 `python drone-id.py` will print the drone ID and button state.
